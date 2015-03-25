@@ -5,3 +5,4 @@
 
 ##Help for git
 * [Git Tutorial](http://rogerdudler.github.io/git-guide/)
+* [Git Markdown Tutorial](https://help.github.com/articles/github-flavored-markdown/)
