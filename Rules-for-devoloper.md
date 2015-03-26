@@ -9,9 +9,14 @@
 * Interfaces begin with capital I followed by capital letter
 * { starts after expression
 * no emphasis for member variables
-* if "space" (a == 1) "space"{</br>
-} else "space"{
-}
+* Spacing 
+```javascript
+if (a == 1) {
+    change();
+} else{
+      throw new Exception();
+  }
+```
 * 1 Tab = 4 Spaces
 
 ##Help for git
