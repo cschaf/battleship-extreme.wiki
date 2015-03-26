@@ -13,7 +13,7 @@
 ```javascript
 if (a == 1) {
     change();
-} else{
+} else {
       throw new Exception();
   }
 ```
