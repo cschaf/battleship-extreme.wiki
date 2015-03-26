@@ -16,6 +16,10 @@ if (a == 1) {
 } else {
       throw new Exception();
   }
+
+while (a == 1) {
+    run();
+}
 ```
 * 1 Tab = 4 Spaces
 
